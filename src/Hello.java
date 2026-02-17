@@ -1,7 +1,9 @@
 
     public class Hello {
         public static void main(String[] args) {
-            System.out.println("Hello from IntelliJ!");
+            int a = 45;
+            int b = 56;
+            System.out.println(a+b);
         }
     }
 
